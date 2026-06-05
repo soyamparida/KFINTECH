@@ -1,0 +1,8 @@
+1- Git is a free-open source version control for developers.
+2- Git is useful because it tracks file changes over time and allows multiple people to collaborate seamlessly on the same codebase without overwriting each other's work.
+3- Git is a local software tool used for version control, while GitHub is a cloud-based hosting platform built to share and collaborate on those Git projects
+
+// three commands learned in the git 
+git add . 
+git commit 
+git push 

@@ -1,0 +1,2 @@
+1-Linux is a free, open-source operating system (OS) modeled on Unix.
+2-ls , pwd , cd
